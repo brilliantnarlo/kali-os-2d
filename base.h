@@ -28,6 +28,8 @@ namespace kali2D {
             void drawHorizontalLine(const int x, const int y, const int length, const Color color, const int width = 2);
             void drawVerticalLine(const int x, const int y, const int length, const Color color, const int width = 2);
 
+            void drawFillSquare(const int x, const int y, const Color color, const int size);
+
 
     };
 }
