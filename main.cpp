@@ -1,6 +1,12 @@
 #include "main.h"
 
 
+void kali2D::Main::clearBuffer(const Color color) {
+    for (Color &pixel : framebuffer) {
+        pixel = color;
+    }
+}
+
 void kali2D::Main::setPixel(int x, int y, const Color color) {
 
     if (x < 0 || x >= WIDTH || y < 0 || y >= HEIGHT) {

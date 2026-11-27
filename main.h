@@ -31,6 +31,7 @@ namespace kali2D {
             
             int main(int argc, char** argv);
             void setPixel(int x, int y, const Color color);
+            void clearBuffer(const Color color);
 
         
             
