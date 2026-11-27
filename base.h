@@ -25,8 +25,8 @@ namespace kali2D {
             void setPixel(int x, int y, const Color color);
             void clearBuffer(const Color color);
 
-            void drawHorizontalLine(const int x, const int y, const int length, const Color color);
-            void drawVerticalLine(const int x, const int y, const int length, const Color color);
+            void drawHorizontalLine(const int x, const int y, const int length, const Color color, const int width = 2);
+            void drawVerticalLine(const int x, const int y, const int length, const Color color, const int width = 2);
 
 
     };

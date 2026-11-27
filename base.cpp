@@ -18,25 +18,29 @@ void kali2D::Base::setPixel(int x, int y, const Color color) {
 }
 
 
-void kali2D::Base::drawHorizontalLine(const int x, const int y, const int length, const Color color) {
-
+void kali2D::Base::drawHorizontalLine(const int x, const int y, const int length, const Color color, const int width = 2) {
     if (length < 0) {
         return;
     }
 
     for (int i = 0; i < length; ++i) {
-        setPixel(x + i, y, color);
+        for (int size = 0; size < width; size++) {
+            setPixel(x + i, y + width, color);
+        }
     }
     
 }
 
-void kali2D::Base::drawVerticalLine(const int x, const int y, const int length, const Color color) {
+void kali2D::Base::drawVerticalLine(const int x, const int y, const int length, const Color color, const int width = 2) {
     if (length < 0) {
         return;
     }
 
     for (int i = 0; i < length; ++i) {
-        setPixel(x, y + i, color);
+        for (int size = 0; size < width; size++) {
+            setPixel(x + width, y + i, color);
+        }
+        
     }
     
 }
