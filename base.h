@@ -1,0 +1,35 @@
+#ifndef BASE_H
+#define BASE_H
+
+#include "vector"
+
+namespace kali2D {
+
+    constexpr int WIDTH = 680;
+    constexpr int HEIGHT = 420;
+
+
+    struct Color {
+        /* data */
+        int red;
+        int green;
+        int blue;
+    };
+
+    inline std::vector<Color> framebuffer(WIDTH * HEIGHT);
+
+    
+    class Base {
+
+        public:
+            void setPixel(int x, int y, const Color color);
+            void clearBuffer(const Color color);
+
+            void drawHorizontalLine(const int x, const int y, const int length, const Color color);
+            void drawVerticalLine(const int x, const int y, const int length, const Color color);
+
+
+    };
+}
+
+#endif
