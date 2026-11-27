@@ -46,6 +46,21 @@ void kali2D::Base::drawVerticalLine(const int x, const int y, const int length, 
 }
 
 
+void kali2D::Base::drawSquare(const int x, const int y, const Color color, const int size = 150) {
+    
+    for (int width = 0; width < size; ++width) {
+        setPixel(x + width, y, color);
+        setPixel(x + width, y + size, color); 
+    }
+
+    for (int height = 0; height < size; ++height) {
+            setPixel(x, y + height, color);
+            setPixel(x + size, y + height, color);
+    }
+    
+}
+
+
 void kali2D::Base::drawFillSquare(const int x, const int y, const Color color, const int size = 150) {
 
     for (int width = 0; width < size; ++width) {
