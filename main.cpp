@@ -1,18 +1,12 @@
 #include "main.h"
-
-
-
-
+#include "display.h"
 int kali2D::Main::main(int argc, char** argv) {
+    
+    kali2D::Projects project;
+    project.verticalTVScreen();
 
-    Color lineColor {255, 255, 255};
-    kali2D::Base base;
-
-    base.drawVerticalLine(100, 100, 200, lineColor);
-
-    return 0;
+    return showFramebuffer();
 }
-
 
 int main(int argc, char** argv) {
     kali2D::Main app;
